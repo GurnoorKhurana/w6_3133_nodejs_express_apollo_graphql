@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Inception",
+    "director_name": "Christopher Nolan",
+    "production_house": "Warner Bros.",
+    "release_date": "July 16, 2010",
+    "rating": 8.8
+  },
+  {
+    "name": "The Matrix",
+    "director_name": "The Wachowskis",
+    "production_house": "Warner Bros.",
+    "release_date": "March 31, 1999",
+    "rating": 8.7
+  },
+  {
+    "name": "The Dark Knight",
+    "director_name": "Christopher Nolan",
+    "production_house": "Warner Bros.",
+    "release_date": "July 18, 2008",
+    "rating": 9.0
+  }
+]
